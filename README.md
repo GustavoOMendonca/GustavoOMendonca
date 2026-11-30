@@ -1,6 +1,8 @@
-<video width="100%" autoplay loop muted playsinline>
-  <source src="media/79c2aa874c588473805c1ec3634b2440_720w.mp4" type="video/mp4">
-</video>
+<p align="center">
+  <a href="media/79c2aa874c588473805c1ec3634b2440_720w.mp4">
+    <img src="media/readme-banner.gif" width="100%" alt="Banner animado de apresentação">
+  </a>
+</p>
 
 # Gustavo de Oliveira Mendonça
 
