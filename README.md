@@ -1,3 +1,7 @@
+<video width="100%" autoplay loop muted playsinline>
+  <source src="media/79c2aa874c588473805c1ec3634b2440_720w.mp4" type="video/mp4">
+</video>
+
 # Gustavo de Oliveira Mendonça
 
 <p align="center">
